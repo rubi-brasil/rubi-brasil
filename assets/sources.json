@@ -1,0 +1,12 @@
+{
+  "reference": "https://plataforma.rubibrasil.com.br/",
+  "images": {
+    "workshop-rubi-logo.png": "https://plataforma.rubibrasil.com.br/assets/workshop-rubi-logo-Dt6ec_sF.png",
+    "hero-mobile.png": "https://plataforma.rubibrasil.com.br/assets/hero-mobile-r1BfWtbk.png",
+    "host.png": "https://plataforma.rubibrasil.com.br/assets/host-DqV5iB5m.png"
+  },
+  "fonts": {
+    "inter-latin.woff2": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "sora-latin.woff2": "https://fonts.gstatic.com/s/sora/v17/xMQ9uFFYT72X5wkB_18qmnndmSdSnh2BAfO5mnuyOo1lfiQwV6-x.woff2"
+  }
+}
